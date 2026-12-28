@@ -1,4 +1,6 @@
-# Drip Lite
+<p align="center"><img src="drip.png" width="128" alt="Drip"></p>
+
+<h1 align="center">Drip Lite</h1>
 
 Games, sound, stats, desktop and chats in one place, on your second screen or in a window.
 
