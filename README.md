@@ -4,6 +4,8 @@
 
 Games, sound, stats, desktop and chats in one place, on your second screen or in a window.
 
+[![Watch the trailer](trailer.png)](https://github.com/drippingbilly/drip-lite/blob/main/trailer.mp4)
+
 **Free during the beta.** It may cost money later.
 
 ## Get it
@@ -13,7 +15,7 @@ Games, sound, stats, desktop and chats in one place, on your second screen or in
 3. Drip opens by itself.
 
 Works with Windows 10 (1809 or newer) and Windows 11, 64 bit.
-A newer version goes over the old one, your settings stay.
+When there is a newer version, Drip shows it in **Settings > Drip**. One tap updates it, your settings stay.
 
 ## Something does not work?
 
@@ -22,7 +24,7 @@ You need a free GitHub account to send it. Everything you post here is public.
 
 ## What Drip sends
 
-Drip has no account, no ads and no tracking. It goes online to look for pictures of your games by their name, once a day to see if there is a newer version, and during setup if Microsoft's WebView2 is missing.
+Drip has no account, no ads and no tracking. It goes online to look for pictures of your games by their name, once a day to see if there is a newer version, to download it when you tap Update, and during setup if Microsoft's WebView2 is missing.
 
 ## Licence
 
