@@ -17,7 +17,7 @@ With sound: [download the trailer](https://github.com/drippingbilly/drip-lite/ra
 3. Drip opens by itself.
 
 Works with Windows 10 (1809 or newer) and Windows 11, 64 bit.
-When there is a newer version, Drip shows it in **Settings > Drip**. One tap updates it, your settings stay.
+When there is a newer version, Drip shows it in **Settings > Drip**. Tap **Update now** or **Later**. Your settings stay.
 
 ## Something does not work?
 
@@ -26,7 +26,7 @@ You need a free GitHub account to send it. Everything you post here is public.
 
 ## What Drip sends
 
-Drip has no account, no ads and no tracking. It goes online to look for pictures of your games by their name, once a day to see if there is a newer version, to download it when you tap Update, and during setup if Microsoft's WebView2 is missing.
+Drip has no account, no ads and no tracking. It goes online to look for pictures of your games by their name, once a day and when you open Settings > Drip to see if there is a newer version, to download it when you tap Update, and during setup if Microsoft's WebView2 is missing.
 
 ## Licence
 
