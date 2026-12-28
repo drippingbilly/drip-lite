@@ -1,0 +1,28 @@
+# Drip Lite
+
+Games, sound, stats, desktop and chats in one place, on your second screen or in a window.
+
+**Free during the beta.** It may cost money later.
+
+## Get it
+
+1. Download **Drip-Lite-Setup.exe** from [the newest release](../../releases/latest).
+2. Open it. Windows may say "unknown publisher": choose **More info**, then **Run anyway**.
+3. Drip opens by itself.
+
+Works with Windows 10 (1809 or newer) and Windows 11, 64 bit.
+A newer version goes over the old one, your settings stay.
+
+## Something does not work?
+
+In Drip: **Settings > Drip > Report a bug**. It saves a report on your desktop and opens the bug page here.
+You need a free GitHub account to send it. Everything you post here is public.
+
+## What Drip sends
+
+Drip has no account, no ads and no tracking. It goes online to look for pictures of your games by their name, once a day to see if there is a newer version, and during setup if Microsoft's WebView2 is missing.
+
+## Licence
+
+Copyright, all rights reserved. You may use the beta for free, but not sell it or pass on a changed version.
+Drip Lite is not open source. This page is for downloads and bug reports.
