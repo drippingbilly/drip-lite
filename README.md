@@ -4,7 +4,9 @@
 
 Games, sound, stats, desktop and chats in one place, on your second screen or in a window.
 
-[![Watch the trailer](trailer.png)](https://github.com/drippingbilly/drip-lite/blob/main/trailer.mp4)
+![Drip Lite](trailer.webp)
+
+With sound: [download the trailer](https://github.com/drippingbilly/drip-lite/raw/main/trailer.mp4) (30 seconds, 8 MB)
 
 **Free during the beta.** It may cost money later.
 
