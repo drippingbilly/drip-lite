@@ -28,6 +28,11 @@ You need a free GitHub account to send it. Everything you post here is public.
 
 Drip has no account, no ads and no tracking. It goes online to look for pictures of your games by their name, once a day and when you open Settings > Drip to see if there is a newer version, to download it when you tap Update, and during setup if Microsoft's WebView2 is missing.
 
+- **Weather**, only after you choose a city: the city's rough position goes to [MET Norway](https://www.met.no), what you type in the city search goes to [OpenStreetMap](https://www.openstreetmap.org/copyright).
+- **Sharp album art**: the song and artist go to Apple's music search. You can switch it off in **Settings > Chats & music**.
+
+Weather data from MET Norway (CC BY 4.0). City search © OpenStreetMap contributors.
+
 ## Licence
 
 Copyright, all rights reserved. You may use the beta for free, but not sell it or pass on a changed version.
